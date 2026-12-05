@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run slopless
-        uses: fabriziosalmi/slopless@dbee19ee7aeb728821c0886fe02bea67b14eeb25 # v1.17.0
+        uses: fabriziosalmi/slopless@ac592ee0b0911c3071faf36871284dc487089886 # v1.18.2
         with:
           patterns: "*.md scripts/**/*.py tests/**/*.py"
           format: sarif
