@@ -14,6 +14,7 @@ Contributions to `awesome-compliance-as-code` are welcome and enforced through a
    - Public source repository with documented installation and quickstart instructions.
    - Active maintenance with commits within the last **540 days (18 months)**, verified automatically via `scripts/check_repo_health.py`.
    - Unarchived repository status on GitHub, GitLab, or equivalent forge.
+   - At least **three months** of public history and at least one tagged release when the entry is proposed, checked in review. A tool proposed by its own maintainer follows the same rule.
 
 4. **Neutral, Factual Descriptions**
    - Maximum of **two sentences** per entry, starting with an uppercase letter and ending with a period (`.`).
